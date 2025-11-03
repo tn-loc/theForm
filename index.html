@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="bg">
+        <img src="images/sparkle.jpg" alt="" class="bg-img">
+        <div class="logo">
+            <img src="./images/odin-lined.png" alt="the Odin Logo" class="odinLogo">
+            <span>ODIN</span>
+        </div>
+    </section>
+    <section class="loginForm">
+        <section class="heading">
+            <h2>This is not a real online service! You know you need something like this in your life
+                to help you realize your deepest dreams. Sign up now to get started.
+            </h2>
+            <h2>You know you want to.</h2>
+        </section>
+        <section class="formSection">
+            <h2>Let's do this</h2>
+            <form action="POST" class="bigFormLayout">
+
+                <div class="formLayout">
+                    <p>
+                        <label for="firstName">FIRST NAME</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </p>
+                    <p>
+                        <label for="lastName">LAST NAME</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </p>
+                </div>
+                <div class="formLayout">
+                    <p>
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    <p>
+                        <label for="pnumber">PHONE NUMBER</label>
+                        <input type="number" id="pnumber" name="pnumber" required>
+                    </p>
+                </div>
+                <div class="formLayout">
+                    <p>
+                        <label for="password">PASSWORD</label>
+                        <input type="password" id="password" name="password" required>
+                    </p>
+                    <p>
+                        <label for="password">CONFIRM PASSWORD</label>
+                        <input type="password" id="password" name="password" required>
+                    </p>
+                </div>
+            </form>
+        </section>
+        <section class="footer">
+            <button type="button" class="cabtn">Create Account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+        </section>
+    </section>
+</body>
+
+</html>
